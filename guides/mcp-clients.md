@@ -204,7 +204,7 @@ the table: it leaves out file reads, deletes, and resets, and a proxied request 
 | `add_preset` | writes | yes | Create an extra preset slot (no hotkey) at the end of the active set and fill it. |
 | `delete_preset` | overwrites or removes | no | Delete an extra preset slot (10 and up); later slots move down one number. |
 | `speak` | writes, may spend or send | yes | Queue text to speak with the current engine, voice, and preset. |
-| `list_personas` | read | yes | List personas (id, name, color, engine, voice, mute, cap_seconds). Changes nothing. |
+| `list_personas` | read | yes | List personas (id, name, color, engine, voice, model, speaking_styles, mute, cap_seconds). |
 | `set_persona` | writes | yes | Set the app-wide persona for plain speak. |
 | `speak_from_file` | writes, may spend or send | no | Speak a UTF-8 text file by path (no picker). Use it only when the user asks. |
 | `stop_speech` | overwrites or removes | yes | Stop the current line, or all queued/playing lines when scope is 'all'. |
@@ -221,7 +221,7 @@ the table: it leaves out file reads, deletes, and resets, and a proxied request 
 | `set_overlay_scale` | writes | yes | Set the quick bar size. The value snaps to a step of 10. |
 | `set_live_voice` | overwrites or removes | yes | Change any fields of the live voice in one step (enters Manual). |
 | `set_translation` | writes, may spend or send | yes | Turn translation on/off, pick the provider, or the source language. |
-| `get_status` | read | yes | Read Manual/preset, the live chips, queue, translation, persona, and speech gates. |
+| `get_status` | read | yes | Read Manual/preset, the live chips, speaking styles, queue, translation, persona, and gates. |
 | `list_engines` | read | yes | List TTS engines and whether each is configured (no secrets). |
 | `list_voice_options` | read | yes | List one kind of live voice option for an engine, with the current choice. |
 | `list_translation_languages` | read | yes | List translation source languages for the active provider and installed Argos pairs. |
