@@ -294,6 +294,16 @@ changing the active persona. A line you type in the app still has no badge.
 as `switch_preset`, `stop_speech`, `clear_speak_history`, or `set_live_chat_mode`. Only the
 person at the PC can quit or restart the app, or add modules.
 
+## The stop_speech tool
+
+With no arguments, `stop_speech` stops the line that is playing, and `scope="all"` stops the queued
+lines too. `line_ids` (from `speak`) and `source` stop only those lines, and the others play on.
+
+`fade_ms` fades the playing line to silence over that many milliseconds instead of cutting it off.
+It is clamped to 0 to 2000, and the default 0 stops at once. Queued lines, and a line whose audio
+has not started, stop at once. The reply comes right away, and the line's `stopped` event on
+`GET /events` follows when the fade ends. A second stop without `fade_ms` ends a running fade.
+
 ## The render_audio tool
 
 `render_audio` takes `text`, an optional `slot` (a slot from `list_presets`; default is the live
