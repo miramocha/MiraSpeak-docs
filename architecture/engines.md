@@ -72,6 +72,7 @@ The registry starts with the built-in engines. A module with the `voice_engine` 
 | Engine | Group | Notes |
 | --- | --- | --- |
 | Piper | In-app (ONNX, CPU) | Official Piper module. English Piper voices, one ONNX file per speaker, downloaded one voice at a time. See the [Piper guide](../guides/piper.md). |
+| OpenRouter | Cloud | Official OpenRouter module. Fish S3 Pro and Drama 3, plus an OpenAI-compatible speech engine. |
 
 | Rule | What happens |
 | --- | --- |
