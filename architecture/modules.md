@@ -54,9 +54,9 @@ These install from GitHub. On **Integrations → Modules**, select **Install fro
 | Agent Chat | https://github.com/miramocha/MiraSpeak-modules/tree/v0.1.0/agentchat | network, filler |
 | Discord | https://github.com/miramocha/MiraSpeak-modules/tree/v0.2.0/discord | audio, network, observe_lines; installs `discord.py[voice]` and `davey` |
 | Piper | https://github.com/miramocha/MiraSpeak-modules/tree/v0.3.0/piper | voice_engine, network; installs `piper-tts` and `pathvalidate` |
-| OpenRouter | https://github.com/miramocha/MiraSpeak-modules/tree/main/openrouter | voice_engine, network, speak |
+| Fish Audio | https://github.com/miramocha/MiraSpeak-modules/tree/main/fish | voice_engine, network, speak |
 
-Timer says a phrase on a schedule. EPUB opens a local book and reads it aloud. Lyrics looks up a song on [LRCLIB](https://lrclib.net). Agent Chat sends what you type to an agent and plays a filler while you wait. The agent speaks the reply. Discord plays everything MiraSpeak speaks in your voice channel through your own bot; setup is in the [Discord guide](../guides/discord.md). Piper adds local English Piper voices; see the [Piper guide](../guides/piper.md). Granting network to a Python module isn't limited to that host: the module runs with the same access as MiraSpeak.
+Timer says a phrase on a schedule. EPUB opens a local book and reads it aloud. Lyrics looks up a song on [LRCLIB](https://lrclib.net). Agent Chat sends what you type to an agent and plays a filler while you wait. The agent speaks the reply. Discord plays everything MiraSpeak speaks in your voice channel through your own bot; setup is in the [Discord guide](../guides/discord.md). Piper adds local English Piper voices; see the [Piper guide](../guides/piper.md). Fish Audio adds one cloud speech engine; see the [Fish Audio guide](../guides/fish.md). Granting network to a Python module isn't limited to that host: the module runs with the same access as MiraSpeak.
 
 ## Engine modules
 
