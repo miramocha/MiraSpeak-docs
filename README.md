@@ -26,6 +26,7 @@ The application source is private. This repository holds the public architecture
 | [Azure Speech + Translator](guides/azure-speech-translator.md) | Guide: create the Azure resources and add keys to MiraSpeak |
 | [Discord voice channel](guides/discord.md) | Guide: create your Discord bot and play MiraSpeak in a voice channel |
 | [Piper voices](guides/piper.md) | Guide: install the Piper module and download local English voices |
+| [Fish Audio](guides/fish.md) | Guide: install the Fish Audio module and pick a speech service |
 | [Hello world module](guides/module-hello-world.md) | Guide: write, install, and run a first MiraSpeak module |
 | [Install a module from GitHub](guides/module-github-install.md) | Guide: publish a module in a repository folder and install it from a link |
 | [Build pylock files](guides/module-packages.md) | Guide: lock a module's Python packages for each platform |

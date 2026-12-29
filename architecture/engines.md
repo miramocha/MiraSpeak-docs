@@ -65,6 +65,12 @@ Voices live in `%LOCALAPPDATA%\MiraSpeak\piper` (`voices.json`, then `voices/<id
 `<id>.onnx.json`). How to install the module and download a voice is in
 [Piper voices](../guides/piper.md).
 
+### Fish Audio
+
+Fish Audio is an engine module, not a built-in engine. Install it under **Integrations → Modules**.
+The engine id is `fish`. How to pick a service, add voices, and set directions is in
+[Fish Audio](../guides/fish.md).
+
 ## Engine modules
 
 The registry starts with the built-in engines. A module with the `voice_engine` permission can add more while it runs (see [Modules](modules.md#engine-modules)).
@@ -72,6 +78,7 @@ The registry starts with the built-in engines. A module with the `voice_engine` 
 | Engine | Group | Notes |
 | --- | --- | --- |
 | Piper | In-app (ONNX, CPU) | Official Piper module. English Piper voices, one ONNX file per speaker, downloaded one voice at a time. See the [Piper guide](../guides/piper.md). |
+| Fish Audio | Cloud | Official Fish Audio module. One engine (`fish`). Fish S3 Pro and Drama 3, through Fish Audio, OpenRouter, or another compatible server. See the [Fish Audio guide](../guides/fish.md). |
 
 | Rule | What happens |
 | --- | --- |

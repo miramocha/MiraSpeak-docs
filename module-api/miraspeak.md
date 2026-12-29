@@ -38,7 +38,8 @@ In MiraSpeak, `on_start` receives a `ModuleContext` with the shared members plus
 | `cue_filler(*, persona_id="", cue="", session_id="", timeout_s=None)` | `filler` | `FillerResult`. Switches the session to `cue` at the next take and restarts its timeout. |
 | `stop_filler(session_id="")` | `filler` | `False` when that session wasn't playing |
 | `engine_config(engine_id)` | `voice_engine` | A copy of the settings table of an engine this module added |
-| `set_engine_config(engine_id, *, voices)` | `voice_engine` | Replaces that engine's voice list (Speak alias → the engine's own voice id) |
+| `set_engine_config(engine_id, *, voices=None, **settings)` | `voice_engine` | Updates that engine's settings table. `voices` replaces the voice list when given. MiraSpeak-owned cache and generate-ahead keys are refused. |
+| `engine_personas()` | `voice_engine` | `tuple[PersonaOption, ...]`: persona id and name for an engine settings page |
 
 `speak` and `speak_lines` raise `SpeakRefusedError` when the line isn't queued: empty text, an empty preset, a full queue, or calls that come too fast. `open_url` shares the speak rate limit, so it can raise `SpeakRefusedError` too.
 
